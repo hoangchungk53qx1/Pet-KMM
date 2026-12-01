@@ -119,7 +119,7 @@ androidx-datastore-preferences-core = { group = "androidx.datastore", name = "da
 
 immutable-collection = { module = "org.jetbrains.kotlinx:kotlinx-collections-immutable", version.ref = "kotlinxCollectionsImmutable" }
 
-jdkDesugar = { module = " com.android.tools:desugar_jdk_libs", version = "2.0.4" }
+jdkDesugar = { module = " com.android.tools:desugar_jdk_libs", version = "2.1.5" }
 
 napier = { module = "io.github.aakira:napier", version = "2.6.1" }
 atomic-fu = { module = "org.jetbrains.kotlinx:atomicfu", version = "0.24.0" }
