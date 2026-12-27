@@ -149,4 +149,4 @@ ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 gradle-spotless = { id = "com.diffplug.gradle.spotless", version.ref = "spotless" }
 detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
 kotlinx-kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kotlinx-kover" }
-buildKonfig = { id = "com.codingfeline.buildkonfig", version = "0.15.1" }
+buildKonfig = { id = "com.codingfeline.buildkonfig", version = "0.25.0" }
